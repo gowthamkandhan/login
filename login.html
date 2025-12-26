@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    
+    <div class="image-section">
+        <img src="v-dis.jpg" alt="Desert Image">
+        <h3>Capturing Moments,<br>Creating Memories</h3>
+    </div>
+
+    <div class="form-section">
+
+        <h1>Create an account</h1>
+        <p class="sub-text">Already have an account? <a href="/login">Log in</a></p>
+
+        <form action="/register" >
+
+            <div class="row">
+                <input type="text" name="first_name" placeholder="First Name">
+                <input type="text" name="last_name" placeholder="Last Name" >
+            </div>
+
+            <input type="number" name="age" placeholder="Age" >
+
+            <input type="password" name="password" placeholder="Enter your password" >
+
+            <div class="terms">
+                <input type="checkbox" id="terms" >
+                <label for="terms">I agree to the <a href="">Terms & Conditions</a></label>
+            </div>
+
+            <button type="submit" class="primary-btn">Create account</button>
+
+            <p class="or-text">or continue with</p>
+
+            <div class="social-buttons">
+                <button type="button" class="google-btn">Google</button>
+                <button type="button" class="apple-btn">Apple</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
